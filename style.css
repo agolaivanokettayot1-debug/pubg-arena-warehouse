@@ -36,3 +36,7 @@ body{background:#111;overflow:hidden;color:#fff;user-select:none}
 #scopes{position:absolute;top:60px;left:50%;transform:translateX(-50%);display:flex;gap:6px}
 #scopes button{position:static;width:auto;height:auto;border-radius:6px;padding:7px 10px;font-size:13px}
 #scopes button.active{background:#f5a623;color:#111}
+#character{pointer-events:none;font-size:40px}
+#helmet{font-size:45px}
+#body{font-size:55px}
+#startBtn{z-index:10}
