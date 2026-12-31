@@ -1,0 +1,38 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;-webkit-tap-highlight-color:transparent}
+body{background:#111;overflow:hidden;color:#fff;user-select:none}
+.hidden{display:none!important}
+#lobby{position:fixed;inset:0;background:linear-gradient(#87b5d6 0%,#d8c9a3 55%,#6b5d43 100%)}
+#profile{position:absolute;top:15px;left:15px;display:flex;gap:10px;align-items:center;background:rgba(0,0,0,.55);padding:8px 14px 8px 8px;border-radius:8px}
+#avatar{font-size:34px;background:#222;border:2px solid #f5a623;border-radius:6px;padding:4px}
+#mapTop{position:absolute;top:15px;left:50%;transform:translateX(-50%);background:rgba(0,0,0,.55);padding:10px 35px;text-align:center;font-size:24px;font-weight:bold;letter-spacing:2px;border-bottom:3px solid #f5a623}
+#mapTop small{font-size:12px;color:#ffd27a}
+#character{position:absolute;left:50%;bottom:12%;transform:translateX(-50%);text-align:center;filter:drop-shadow(0 15px 10px rgba(0,0,0,.5))}
+#helmet{font-size:90px;line-height:1}
+#body{font-size:110px;line-height:1}
+#gun{margin-top:10px;background:linear-gradient(90deg,#bfefff,#fff,#7fd4ff);color:#075985;font-weight:bold;padding:10px 20px;border-radius:6px;box-shadow:0 0 20px #7fd4ff}
+#startBtn{position:absolute;right:35px;bottom:35px;background:#f5a623;color:#111;border:0;padding:18px 70px;font-size:26px;font-weight:bold;letter-spacing:2px;transform:skewX(-12deg);cursor:pointer}
+#loading{position:fixed;inset:0;background:linear-gradient(#222,#555);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:15px}
+#loadBarBox{width:70%;height:14px;background:#222;border:1px solid #fff}
+#loadBar{height:100%;width:0;background:#f5a623}
+#game{position:fixed;inset:0;width:100%;height:100%;background:#87b5d6}
+#hud{position:fixed;inset:0;pointer-events:none}
+#score{position:absolute;top:12px;left:50%;transform:translateX(-50%);background:rgba(0,0,0,.5);padding:8px 20px;font-weight:bold}
+#ammo{position:absolute;right:25px;bottom:120px;font-size:28px;font-weight:bold;text-shadow:2px 2px #000}
+#health{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);width:260px;height:12px;background:rgba(0,0,0,.6)}
+#healthBar{height:100%;width:100%;background:#fff}
+#crosshair{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:28px;text-shadow:1px 1px #000}
+#killFeed{position:absolute;top:60px;right:15px;text-align:right;text-shadow:1px 1px #000}
+#joystick{position:absolute;left:35px;bottom:55px;width:130px;height:130px;border:2px solid rgba(255,255,255,.6);border-radius:50%;background:rgba(0,0,0,.25);pointer-events:auto}
+#stick{position:absolute;left:40px;top:40px;width:50px;height:50px;border-radius:50%;background:rgba(255,255,255,.75)}
+#hud button{position:absolute;pointer-events:auto;border:2px solid rgba(255,255,255,.7);background:rgba(0,0,0,.4);color:#fff;border-radius:50%;width:62px;height:62px;font-size:24px}
+#fireBtn{right:35px;bottom:55px;width:88px!important;height:88px!important;font-size:40px!important;background:rgba(245,166,35,.55)!important}
+#jumpBtn{right:145px;bottom:45px}
+#crouchBtn{right:145px;bottom:125px}
+#proneBtn{right:55px;bottom:165px}
+#reloadBtn{right:215px;bottom:95px}
+#fppBtn{right:20px;top:70px;border-radius:8px!important;font-size:15px!important}
+#peekLeft{left:180px;bottom:150px}
+#peekRight{left:255px;bottom:150px}
+#scopes{position:absolute;top:60px;left:50%;transform:translateX(-50%);display:flex;gap:6px}
+#scopes button{position:static;width:auto;height:auto;border-radius:6px;padding:7px 10px;font-size:13px}
+#scopes button.active{background:#f5a623;color:#111}
