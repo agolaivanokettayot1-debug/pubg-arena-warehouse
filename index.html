@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>PUBG ARENA - Warehouse</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="lobby">
+  <div id="profile">
+    <div id="avatar">🪖</div>
+    <div><b>Chasseur</b><br><small>Level 50</small></div>
+  </div>
+
+  <div id="mapTop">WAREHOUSE<br><small>TDM 4v4 • OFFLINE</small></div>
+
+  <div id="character">
+    <div id="helmet">🪖</div>
+    <div id="body">🧥🎒</div>
+    <div id="gun">❄️ M416 GLACIER ❄️</div>
+  </div>
+
+  <button id="startBtn">START</button>
+</div>
+
+<div id="loading" class="hidden">
+  <h1>WAREHOUSE</h1>
+  <p>TDM 4v4</p>
+  <div id="loadBarBox"><div id="loadBar"></div></div>
+  <p id="loadText">Loading... 0%</p>
+</div>
+
+<canvas id="game" class="hidden"></canvas>
+
+<div id="hud" class="hidden">
+  <div id="score">BLUE 0 - 0 RED</div>
+  <div id="ammo">40 / ∞</div>
+  <div id="health"><div id="healthBar"></div></div>
+  <div id="crosshair">+</div>
+  <div id="killFeed"></div>
+  <div id="joystick"><div id="stick"></div></div>
+  <button id="fireBtn">🔫</button>
+  <button id="jumpBtn">⬆</button>
+  <button id="crouchBtn">⬇</button>
+  <button id="proneBtn">🧎</button>
+  <button id="reloadBtn">↻</button>
+  <button id="fppBtn">FPP</button>
+  <button id="peekLeft">◀</button>
+  <button id="peekRight">▶</button>
+  <div id="scopes">
+    <button data-scope="1" class="active">Red Dot</button>
+    <button data-scope="2">2x</button>
+    <button data-scope="3">3x</button>
+    <button data-scope="4">4x</button>
+  </div>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
